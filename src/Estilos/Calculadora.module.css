@@ -1,0 +1,96 @@
+
+
+.fondo{
+    background-color: darkgreen;
+    border: 10px solid black;
+}
+
+.fondoCalculadora1{
+
+
+    background-color: darkorange;
+    width: 50%;
+    margin: auto;
+    border: 10px solid black;
+    margin-top: 25px;
+}
+
+.fondoCalculadora2{
+
+
+    background-color: rgb(247, 0, 255);
+    border: 10px solid black;
+    width: 50%;
+    margin: auto;
+    margin-top: 25px;
+    margin-bottom: 55px;
+}
+
+
+.cajita{
+
+    font-size: 20px;
+    width: 15%;
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    text-align: center;
+    letter-spacing: 10px;
+    font-family:monospace;
+    font-style: italic;
+    border: 5px solid rebeccapurple;
+  
+}
+
+.cajita1{
+
+    font-size: 20px;
+    width: 15%;
+    border-radius: 20px;
+    color: white;
+    background-color: black;
+    text-align: center;
+    letter-spacing: 10px;
+    font-family:monospace;
+    font-style: italic;
+    border: 5px solid rebeccapurple;
+    margin-top: 10px;
+
+
+}
+
+.cajita1:hover{
+
+    cursor: pointer;
+    opacity: 0.8;
+    border: 5px solid white;
+    transform: scale(1.2);
+}
+
+.cajita1:active{
+
+    background-color: red;
+}
+
+
+.Link{
+
+    border: 3px solid black;
+    background-color: rgb(249, 92, 8);
+    color: rgb(250, 248, 248);
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+    font-family:cursive;
+    letter-spacing: 3px;
+    word-spacing: 5px;
+    text-decoration:none;
+    border-radius: 20px;
+    margin-bottom:55px;
+    margin-top: 55px;
+}
+
+.Link:hover{
+
+    background-color: rgb(10, 0, 0);
+}

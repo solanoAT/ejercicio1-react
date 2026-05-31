@@ -1,0 +1,60 @@
+
+
+
+.pagina{
+    background-color: rgb(135, 209, 222);
+   padding: 150px;
+    
+    
+}
+
+
+.formulario{
+
+    background-color: aquamarine;
+    width: 50%;
+    margin: auto;
+    padding: 75px;
+    border-radius: 25px; 
+    
+}
+
+.entrada1{
+
+    padding: 10px;
+}
+
+.entrada2{
+
+    padding: 10px;
+}
+
+.entrada3{
+
+    padding: 10px;
+    margin-right: 25px;
+}
+
+.entrada4{
+
+    padding: 10px;
+    margin-right: 32px;
+}
+
+.entrada5{
+
+    padding: 10px;
+    margin-left: 24px;
+}
+
+
+
+.link{
+
+    background-color: cadetblue;
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 25px;
+    margin-top: 20px;
+}

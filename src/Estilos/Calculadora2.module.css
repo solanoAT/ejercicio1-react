@@ -1,0 +1,92 @@
+
+
+
+.pagina{
+
+    background-color: rgb(15, 15, 15);
+    padding: 200px;
+}
+
+.titulo{
+
+    background-color: aliceblue;
+    
+}
+
+.formulario{
+    
+    padding:25px;
+    background-color: blueviolet;
+    border-radius: 75%;
+}
+
+.Resultado{
+
+    background-color: aliceblue;
+    color: rgb(239, 5, 52);
+    border-radius: 27px;
+    padding: 20px;
+    text-align: center;
+    width: 50%;
+    margin-left: 25%;
+}
+
+
+.entrada{
+
+    background-color: blue;
+    color: rgb(19, 221, 46);
+    width: 20%;
+    margin: auto;
+    border-radius: 100px;
+    padding: 20px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+
+
+}
+
+.operador{
+
+    width: 4%;
+    margin:auto;
+    margin-top: 5px;
+    border-radius: 70%;
+    background-color: aquamarine;
+    color: rgb(55, 0, 255);
+    text-align: center;
+    text-decoration-style:dotted;
+    padding: 16px;
+    
+}
+
+
+.sss{
+
+    margin-top: 40px;
+}
+
+.inicio{
+
+    width: 50%;
+    background-color: chartreuse;
+    border-radius: 2px;
+    padding: 20px;
+    margin: auto;
+    color:cornflowerblue;
+    margin-top: 100px;
+
+
+}
+
+.inicio:hover{
+    color: white;
+    background-color: black;
+}
+
+.texto{
+    color: rgb(0, 0, 0);
+    text-shadow: blue;
+    text-anchor: middle;
+    
+}

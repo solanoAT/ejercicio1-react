@@ -1,0 +1,62 @@
+
+
+.pagina{
+
+    background-color: rgb(16, 0, 0);
+    padding: 200px;
+}
+
+.formulario{
+
+    background-color: rgb(226, 43, 52);
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 25px;
+    
+}
+
+.entrada{
+
+    border-radius: 25px;
+    padding: 25px;
+    background-color: blue;
+    width: 20%;
+    margin:auto;
+    margin-bottom: 40px;
+
+
+}
+
+.mostrar{
+    background-color: aliceblue;
+}
+
+.volver{
+
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 40px;
+    margin: auto;
+    width: 50%;
+}
+
+.volver:hover{
+    background-color: chartreuse;
+}
+
+.salir{
+
+    text-decoration: none;
+    color: forestgreen;
+    text-shadow: 0em;
+    
+}
+
+
+
+.salir:hover{
+
+    color: rgb(251, 4, 4);
+    background-color:white;
+}
